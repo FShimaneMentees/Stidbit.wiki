@@ -3,5 +3,15 @@
 知っておくべき仕様や、良い実装方法、ハマったところとその対処方法などをまとめる。
 
 ## Docker
+### docker-compose up 実行時のよくあるエラー対処法
+#### A server is already running
+- 問題
+  * 終了したはずのRails付属のサーバーが正常に終了していない。
+  * server.pid に pid の情報が保持されたまま終了してしまっている。
 
+- 対処法
+  * ```docker-compose run --rm web bash```コマンドで、web コンテナに侵入する。
+  * ```{project}/tmp/pids/server.pid```を削除する。
+  * ```exit```で web コンテナから抜け出す。
+  * ```docker-compose up```コマンドで立ち上げ直す。
 ## Rails
