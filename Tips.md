@@ -23,7 +23,8 @@
 - `ActiveRecord::RecordNotFound` などの例外が発生した時には、 Rails が 404 ページを表示してくれる (public/ 配下)
 - ただし、開発環境では表示しないようになっているため、エラーページをチェックしたい場合は開発環境でのエラー表示の設定をいじることで確認できる。
 
-```(config/environments/development.rb)
+```[config/environments/development.rb]
  # Show full error reports.
   config.consider_all_requests_local = false
 ```
+- 何でもかんでも例外処理を書けば良いわけではなく、rail が既にうまくやってくれている場合があるということを考慮することが大切
