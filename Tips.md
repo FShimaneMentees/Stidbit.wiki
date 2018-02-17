@@ -27,4 +27,5 @@
  # Show full error reports.
   config.consider_all_requests_local = false
 ```
+
 - 何でもかんでも例外処理を書けば良いわけではなく、rail が既にうまくやってくれている場合があるということを考慮することが大切
