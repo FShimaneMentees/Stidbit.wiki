@@ -2,6 +2,8 @@
 開発中に学んだ docker, Ruby, Rails, TypeScript 等について、
 知っておくべき仕様や、良い実装方法、ハマったところとその対処方法などをまとめる。
 
+※ 増えてきたら別画面にしてリンクを貼る
+
 ## Docker
 ### docker-compose up 実行時のよくあるエラー対処法
 #### A server is already running
@@ -14,4 +16,8 @@
   * ```{project}/tmp/pids/server.pid```を削除する。
   * ```exit```で web コンテナから抜け出す。
   * ```docker-compose up```コマンドで立ち上げ直す。
+
+
 ## Rails
+### 404 ページなどを開発環境で表示させる
+ActiveRecord::RecordNotFound などの例外が発生した時には Rails が 404 ページを表示してくれる
